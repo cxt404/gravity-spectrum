@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gravity-spectrum"
+version = "0.1.0"
+description = "Scale-limited kernel decomposition for multiscale gravitational energy spectra in molecular clouds"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Xiao-Tong Chen"},
+    {name = "Guang-Xing Li"},
+    {name = "Andreas Burkert"},
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "astropy>=5.3",
+    "plotly>=5.15",
+]
+
+[project.optional-dependencies]
+gpu = ["torch>=2.0"]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
